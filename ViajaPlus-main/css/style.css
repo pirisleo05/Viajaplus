@@ -1,0 +1,642 @@
+body {
+    margin: 0;
+    font-family: "Montserrat", sans-serif;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    background-color: #ffffff;
+}
+
+.logo img {
+    height: 40px;
+}
+
+
+/* boton de pantalla emergente o ventana modal */
+
+.boton-modal {
+    padding: 20px;
+    background-color: #ffffff;
+}
+
+.boton-modal label {
+    margin: 0px;
+    margin-bottom: 0px;
+    font-size: 1.5rem;
+    color: #ffffff;
+    text-decoration: none;
+    background-color: #356af0;
+    padding: 8px;
+    border-radius: 15px;
+    cursor: pointer;
+}
+
+.boton-modal label:hover {
+    background-color: #0f153e;
+}
+
+#btn-modal {
+    display: none;
+}
+
+.container-modal {
+    width: 100%;
+    height: 100vh;
+    position: fixed;
+    top: 0;
+    left: 0;
+    background-color: rgba(144, 148, 150, 0.8);
+    display: none;
+    justify-content: center;
+    align-items: center;
+    z-index: 100;
+}
+
+#btn-modal:checked~.container-modal {
+    display: flex;
+}
+
+.content-modal {
+    width: 100%;
+    max-width: 400px;
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 4px;
+}
+
+.content-modal h2 {
+    margin-bottom: 15px;
+}
+
+.content-modal p {
+    padding: 15px 0px;
+    border-top: 1px solid #d7d0e1;
+    border-bottom: 1px solid #d7d0e1;
+}
+
+.content-modal .btn-cerrar {
+    width: 100%;
+    margin-top: 15px;
+    display: flex;
+    justify-content: flex-end;
+}
+
+.content-modal .btn-cerrar label {
+    padding: 10px 15px;
+    background-color: #0073e6;
+    color: #fff;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all 300ms ease;
+}
+
+.content-modal .btn-cerrar label:hover {
+    background-color: #271c66;
+}
+
+.cerrar-modal {
+    width: 100%;
+    height: 100vh;
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: -1;
+}
+
+
+/* hasta aca */
+
+.contact {
+    display: flex;
+    align-items: center;
+    padding: 5px 10px;
+    border-radius: 20px;
+}
+
+.contact i {
+    color: #ff1493;
+    margin-right: 5px;
+}
+
+.contact a {
+    color: #ff1493;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.faq {
+    display: flex;
+    align-items: center;
+    color: #6c63ff;
+    font-size: 14px;
+}
+
+.faq i {
+    margin-right: 5px;
+}
+
+
+/* Navbar */
+
+.navbar {
+    background-color: #ffffffce;
+    padding: 10px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    z-index: 1;
+    height: 70px;
+    color: #0073e6;
+}
+
+.navbar .menu :hover {
+    color: #ff1493;
+    text-decoration: none;
+}
+
+.navbar .logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: white;
+}
+
+.navbar .menu {
+    margin-top: 50px;
+    display: flex;
+    align-items: center;
+    z-index: 1;
+    text-decoration: none;
+    font-size: 15px;
+}
+
+.navbar .menu a {
+    color: rgb(44, 42, 42);
+    text-decoration: none;
+    margin: 0 15px;
+    position: relative;
+    z-index: 1;
+    margin-bottom: 30px;
+}
+
+.navbar .menu a:after {
+    font-family: "Montserrat", sans-serif;
+    font-weight: 900;
+    margin-left: 5px;
+}
+
+.navbar .menu .language {
+    display: flex;
+    align-items: center;
+}
+
+.navbar .menu .language i {
+    margin-right: 5px;
+}
+
+.hamburger {
+    display: none;
+    font-size: 24px;
+    color: white;
+    cursor: pointer;
+}
+
+@media (max-width: 768px) {
+    .navbar .menu {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        background-color: #007bff;
+        position: absolute;
+        top: 50px;
+        left: 0;
+        z-index: 1;
+    }
+    .navbar .menu a {
+        margin: 10px 0;
+        text-align: center;
+        z-index: 1;
+    }
+    .hamburger {
+        display: block;
+        z-index: 1;
+    }
+}
+
+
+/* banner y contenedor de busqueda */
+
+.carousel {
+    position: relative;
+    width: 100%;
+    /* Ajusta el ancho máximo */
+    height: 400px;
+    overflow: hidden;
+    margin: 0 auto;
+}
+
+.carousel img {
+    margin-top: 20px;
+    width: 50%;
+    margin-left: 720px;
+    height: 340px;
+    object-fit: cover;
+    border-radius: 20px;
+    box-shadow: 0 4px 8px rgb(0, 0, 0);
+    border: black;
+}
+
+.carousel .hero-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 48px;
+    font-weight: bold;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+    color: white;
+}
+
+
+/* Barra de búsqueda */
+
+.search-bar {
+    position: absolute;
+    bottom: 20px;
+    left: 27%;
+    transform: translateX(-50%);
+    background-color: #ffffff;
+    /* Fondo translúcido */
+    padding: 20px;
+    border-radius: 20px;
+    /* Bordes redondeados */
+    display: block;
+    justify-content: space-around;
+    align-items: center;
+    color: rgb(0, 0, 0);
+    width: 35%;
+    height: 340px;
+    box-shadow: 0 4px 8px rgb(0, 0, 0);
+    border: black;
+    margin-bottom: 20px;
+    /* Sombra */
+    font-size: 13px;
+}
+
+.search-bar div {
+    text-align: left;
+    padding: 0 20px;
+}
+
+.search-bar div:last-child {
+    border-right: none;
+}
+
+.search-bar div i {
+    font-size: 24px;
+    margin-bottom: 5px;
+}
+
+.search-bar input {
+    background: none;
+    text-align: center;
+    margin-top: 10px;
+    width: 350px;
+}
+
+.search-bar button {
+    background-color: #007bff;
+    border: none;
+    color: rgb(255, 255, 255);
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-left: 45px;
+    margin-top: 20px;
+    width: 80%;
+}
+
+.search-bar button i {
+    margin-left: 10px;
+    font-size: 16px;
+}
+
+.search-options {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+    color: rgba(0, 0, 0, 0.8);
+}
+
+.search-options a {
+    color: rgb(0, 0, 0);
+    text-decoration: none;
+    margin: 0 10px;
+    font-size: 16px;
+}
+
+.search-options a.active {
+    font-weight: bold;
+}
+
+#destination h1 {
+    color: #0f5aa5;
+}
+
+
+/* Responsividad de los mismos */
+
+@media (max-width: 768px) {
+    .carousel {
+        height: 100%;
+    }
+    .carousel img {
+        height: 100%;
+    }
+    .carousel .hero-text {
+        font-size: 24px;
+    }
+    .search-bar {
+        flex-direction: column;
+        padding: 10px;
+        width: 90%;
+    }
+    .search-bar div {
+        border-right: none;
+        border-bottom: 1px solid #ccc;
+        padding: 10px 0;
+    }
+    .search-bar div:last-child {
+        border-bottom: none;
+    }
+    .search-bar button {
+        margin-top: 10px;
+    }
+    .search-options {
+        flex-direction: column;
+        margin-top: 10px;
+    }
+    .search-options a {
+        margin: 5px 0;
+    }
+}
+
+
+/* Responsive adjustments */
+
+@media (max-width: 1024px) {
+    .carousel {
+        max-width: 900px;
+        /* Ajuste para pantallas medianas */
+    }
+    .carousel img {
+        height: 500px;
+        /* Ajustar la altura para pantallas medianas */
+    }
+}
+
+@media (max-width: 768px) {
+    .carousel {
+        height: 400px;
+        max-width: 700px;
+        /* Ajuste para pantallas más pequeñas */
+    }
+    .carousel img {
+        height: 400px;
+    }
+}
+
+@media (max-width: 480px) {
+    .carousel {
+        height: 300px;
+        max-width: 400px;
+        /* Ajuste para pantallas pequeñas */
+    }
+    .carousel img {
+        height: 300px;
+    }
+}
+
+
+/* viaja con nosotros */
+
+.container {
+    text-align: center;
+    margin-top: 50px;
+    background-color: #d8d5d5;
+    padding-top: 20px;
+    background-color: #ffe6f2;
+}
+
+.container h1 {
+    color: #1a73e8;
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+.container p {
+    color: #6c757d;
+    font-size: 18px;
+    margin-bottom: 40px;
+}
+
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    width: 250px;
+    overflow: hidden;
+    text-align: left;
+    margin-bottom: 20px;
+}
+
+.card img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+}
+
+.card-content {
+    padding: 20px;
+}
+
+.card-content h3 {
+    font-size: 18px;
+    margin: 0 0 10px;
+}
+
+.card-content p {
+    font-size: 14px;
+    color: #6c757d;
+    margin: 0 0 20px;
+}
+
+.card-content .button {
+    display: block;
+    text-align: center;
+    background-color: #007bff;
+    color: #fff;
+    padding: 10px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+.card-content .button:hover {
+    background-color: #00a3a8;
+}
+
+@media (max-width: 768px) {
+    .container h1 {
+        font-size: 28px;
+    }
+    .container p {
+        font-size: 16px;
+    }
+    .card {
+        width: 100%;
+        max-width: 300px;
+    }
+}
+
+@media (max-width: 480px) {
+    .container h1 {
+        font-size: 24px;
+    }
+    .container p {
+        font-size: 14px;
+    }
+    .card {
+        width: 100%;
+        max-width: 100%;
+    }
+}
+
+
+/* seccion del interior del chaco*/
+
+.turismo-seccion {
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+    background-color: #d7d0e1;
+}
+
+.turismo-container {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 20px;
+    max-width: 1200px;
+    width: 100%;
+}
+
+.turismo-paquete {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.turismo-anuncio {
+    background-color: #d7d0e1;
+    border-radius: 10px;
+    padding: 40px;
+    /* Incrementa el padding para hacerla más destacada */
+    text-align: center;
+}
+
+.turismo-anuncio h1 {
+    font-size: 28px;
+    /* Aumenta el tamaño de la fuente del texto principal */
+    color: #0073e6;
+    margin-bottom: 20px;
+}
+
+.turismo-anuncio img {
+    width: 100%;
+    margin: 20px 0;
+    max-width: 300px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+    background-color: #d7d0e1;
+}
+
+.turismo-anuncio a {
+    color: #0073e6;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.turismo-tarjetas {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: auto auto;
+    gap: 20px;
+}
+
+.tarjeta-ciudad {
+    position: relative;
+    display: block;
+    overflow: hidden;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}
+
+.tarjeta-ciudad img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}
+
+.tarjeta-ciudad:hover img {
+    transform: scale(1.05);
+}
+
+.overlay-texto {
+    position: absolute;
+    bottom: 10px;
+    left: 10px;
+    color: white;
+    background-color: rgba(0, 0, 0, 0.5);
+    padding: 10px;
+    border-radius: 5px;
+}
+
+.overlay-texto h2 {
+    font-size: 24px;
+    margin: 0;
+}
+
+.overlay-texto span {
+    background-color: #e53935;
+    color: white;
+    padding: 5px 10px;
+    border-radius: 20px;
+    margin-top: 10px;
+    display: inline-block;
+}
+
+.tarjeta-grande {
+    grid-column: span 2;
+    width: 100%;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}
+
+@media (max-width: 768px) {
+    .turismo-container {
+        grid-template-columns: 1fr;
+    }
+    .turismo-tarjetas {
+        grid-template-columns: 1fr;
+    }
+}

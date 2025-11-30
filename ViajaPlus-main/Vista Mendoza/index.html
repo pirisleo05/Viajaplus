@@ -1,0 +1,271 @@
+<html>
+ <head>
+  <title>
+   ViajaPlus
+  </title>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css" rel="stylesheet"/>
+  <style>
+   body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f5f5f5;
+        }
+        .header {
+            background-color: #0033a0;
+            padding: 10px 20px;
+            color: white;
+            display: flex;
+            align-items: center;
+        }
+        .header img {
+            height: 40px;
+        }
+        .container {
+            padding: 20px;
+        }
+        .sort-selection {
+            text-align: right;
+            margin-bottom: 20px;
+        }
+        .sort-selection select {
+            border: none;
+            background-color: #e0e0e0;
+            padding: 5px 10px;
+            border-radius: 5px;
+        }
+        .trip-card {
+            background-color: white;
+            padding: 20px;
+            border-radius: 10px;
+            margin-bottom: 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: relative;
+        }
+        .trip-card .trip-info {
+            display: flex;
+            align-items: center;
+        }
+        .trip-card .trip-info img {
+            height: 40px;
+            margin-right: 10px;
+        }
+        .trip-card .trip-info .trip-type {
+            background-color: black;
+            color: white;
+            padding: 5px 10px;
+            border-radius: 5px;
+            font-size: 12px;
+        }
+        .trip-card .trip-details {
+            text-align: center;
+        }
+        .trip-card .trip-details .time {
+            font-size: 24px;
+            margin: 0;
+        }
+        .trip-card .trip-details .location {
+            font-size: 14px;
+            color: #888;
+        }
+        .trip-card .trip-details .duration {
+            font-size: 14px;
+            color: #888;
+            margin: 10px 0;
+        }
+        .trip-card .trip-details .details-button {
+            background-color: white;
+            border: 2px solid #0033a0;
+            color: #0033a0;
+            padding: 5px 10px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        .trip-card .price {
+            text-align: center;
+        }
+        .trip-card .price .amount-button {
+            background-color: #ff0000;
+            color: white;
+            padding: 10px 20px;
+            border-radius: 10px;
+            font-size: 18px;
+            border: none;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+            position: relative;
+        }
+        .trip-card .price .amount-button:hover {
+            background-color: #cc0000;
+        }
+        .trip-card .price .amount-button .arrow {
+            margin-left: 10px;
+            font-size: 12px;
+        }
+        .trip-card .availability {
+            text-align: right;
+            font-size: 14px;
+            color: #888;
+        }
+        .payment-methods {
+            display: flex;
+            justify-content: space-around;
+            margin-top: 10px;
+        }
+        .payment-methods .method {
+            text-align: center;
+            font-size: 12px;
+            color: #888;
+        }
+        .info-menu {
+            display: none;
+            position: relative;
+            top: 100%;
+            left: 50%;
+            transform: translateX(-50%);
+            background-color: white;
+            border: 1px solid #ccc;
+            border-radius: 10px;
+            padding: 10px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+            z-index: 10;
+        }
+        .info-menu p {
+            margin: 0;
+            padding: 5px 0;
+        }
+        .info-menu a {
+            text-decoration: none;
+            color: #0033a0;
+            display: block;
+            padding: 20px 20;
+        }
+        .info-menu a:hover {
+            text-decoration: underline;
+        }
+  </style>
+  <script>
+   function toggleInfoMenu(button) {
+            var infoMenu = button.nextElementSibling;
+            if (infoMenu.style.display === "none" || infoMenu.style.display === "") {
+                infoMenu.style.display = "block";
+            } else {
+                infoMenu.style.display = "none";
+            }
+        }
+  </script>
+ </head>
+ <body>
+  <div class="header">
+   <img class="header" height="40" src="./assets/logo.png" width="65"/>
+  </div>
+  <div class="container">
+   <div class="sort-selection">
+    <label for="sort">
+     Ordenar por
+    </label>
+    <select id="sort">
+     <option value="early">
+      más temprano
+     </option>
+    </select>
+   </div>
+   <div class="trip-card">
+    <div class="trip-info">
+     <img class="trip-info" height="40" src="./assets/Red and Blue Modern Logistic Creative Logo.png" width="150"/>
+     <div class="trip-type">
+      CAMA
+     </div>
+    </div>
+    <div class="trip-details">
+     <p class="time">
+      20:45
+     </p>
+     <p class="location">
+      Resistencia Terminal
+     </p>
+     <p class="duration">
+      11h 15m
+     </p>
+     <p class="location">
+      08:00
+     </p>
+     <p class="location">
+      Mendoza Terminal
+     </p>
+     <button class="details-button">
+      Ver detalles
+     </button>
+    </div>
+    <div class="price">
+     <button class="amount-button" onclick="toggleInfoMenu(this)">
+      $ 125.000
+      <br/>
+      POR PERSONA
+      <i class="fas fa-chevron-down arrow"></i>
+     </button>
+     <div class="info-menu">
+      <a href="./ViajaPlus-main/index.html">
+       Planta Alta
+      </a>
+      <a href="#">
+       Planta Baja
+      </a>
+     </div>
+    </div>
+    <div class="availability">
+     Quedan 9 asientos disponibles
+    </div>
+   </div>
+   <div class="trip-card">
+    <div class="trip-info">
+     <img class="trip-info" height="40" src="./assets/Red and Blue Modern Logistic Creative Logo.png" width="150"/>
+     <div class="trip-type">
+      SEMICAMA
+     </div>
+    </div>
+    <div class="trip-details">
+     <p class="time">
+      20:45
+     </p>
+     <p class="location">
+      Resistencia Terminal
+     </p>
+     <p class="duration">
+      11h 15m
+     </p>
+     <p class="location">
+      08:00
+     </p>
+     <p class="location">
+      Mendoza Terminal
+     </p>
+     <button class="details-button">
+      Ver detalles
+     </button>
+    </div>
+    <div class="price">
+     <button class="amount-button" onclick="toggleInfoMenu(this)">
+      $ 95.000
+      <br/>
+      POR PERSONA
+      <i class="fas fa-chevron-down arrow"></i>
+     </button>
+     <div class="info-menu">
+      <a href="./Asientos/index .html">
+       Planta Alta
+      </a>
+      <a href="#">
+       Planta Baja
+      </a>
+     </div>
+    </div>
+    <div class="availability">
+     Quedan 38 asientos disponibles
+    </div>
+   </div>
+  </div>
+ </body>
+</html>

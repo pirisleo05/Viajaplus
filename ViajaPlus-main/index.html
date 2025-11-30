@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>ViajaPlus
+        
+    </title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css" rel="stylesheet" />
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="stylesheet" href="./css/footer.css">
+    <!-- Start of HubSpot Embed Code -->
+    <script type="text/javascript" id="hs-script-loader" async defer src="//js-na1.hs-scripts.com/47398269.js"></script>
+    <!-- End of HubSpot Embed Code -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <!-- Navbar y Header con contenedor de reservas -->
+    <div class="navbar">
+        <div class="logo">
+            <img class="logo" src="./assets/Red and Blue Modern Logistic Creative Logo.png" alt="">
+        </div>
+        <div class="hamburger" onclick="toggleMenu()">
+            <i class="fas fa-bars"></i>
+        </div>
+        <div class="menu" id="menu">
+            <a href="#">Plan de viaje</a>
+            <a href="#">Viajar con nosotros</a>
+            <a href="#">Corporativo</a>
+            <a href="#">Atención al cliente</a>
+            <div class="language">
+                <a href="#">ARG</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="carousel">
+        <img alt="A yellow toy van on a sandy beach with the text 'Summer Time' in a retro font" height="700" src="./assets/slide.png" width="1745" />
+        <div class="hero-text">
+
+        </div>
+
+        <div class="search-bar">
+            <div>
+                <div>Origen</div>
+                <input placeholder="Ingrese Ciudad o Terminal" type="datetime" />
+            </div>
+
+            <div>
+                <div>Destino</div>
+                <input placeholder="Ingrese Ciudad o Terminal" type="datetime" />
+            </div>
+
+            <div>
+                <div>Partida</div>
+                <input placeholder="Fecha partida" type="datetime-local" />
+            </div>
+
+            <div>
+                <div>Regreso(opcional)</div>
+                <input placeholder="Fecha regreso" type="datetime-local" />
+            </div>
+
+            <div>
+                <div>Pasajeros</div>
+                <input placeholder="cantidad" type="number" />
+            </div>
+            <button>
+                Buscar pasajes
+           </button>
+
+        </div>
+    </div>
+
+    <!--   
+    <div class="container">
+        <h1>Conoce nuestros destinos</h1>
+        <p>Viaja sin límites por toda la Argentina con nosotros.</p>
+        
+        <div class="cards">
+          <div class="card">
+            <img 
+            src="./assets/descarga.jpeg" 
+              alt="Imagen de Buenos Aires con un bus amarillo" 
+              width="250" 
+              height="150"
+            />
+            <div class="card-content">
+              <h3>Ruta desde Buenos Aires</h3>
+              <p>
+                Lorem ipsum dolor sit amet.
+                <br/>Lorem ipsum dolor sit amet.
+              </p>
+              <a href="#" class="button">Saber más</a>
+            </div>
+          </div>
+      
+          <div class="card">
+            <img 
+            src="./assets/descarga.jpeg" 
+              alt="Imagen de un paisaje con un árbol y un cielo azul" 
+              width="250" 
+              height="150"
+            />
+            <div class="card-content">
+              <h3>Ruta desde Buenos Aires</h3>
+              <p>
+                Lorem ipsum dolor sit amet.
+                <br/>Lorem ipsum dolor sit amet.
+              </p>
+              <a href="#" class="button">Saber más</a>
+            </div>
+          </div>
+      
+          <div class="card">
+            <img 
+              src="./assets/descarga.jpeg" 
+              alt="Imagen de un bus en un paisaje montañoso" 
+              width="250" 
+              height="150"
+            />
+            <div class="card-content">
+              <h3>Ruta desde Buenos Aires</h3>
+              <p>
+               Lorem ipsum dolor sit amet.
+                <br/>Lorem ipsum dolor sit amet.
+              </p>
+              <a href="#" class="button">Saber más</a>
+            </div>
+          </div>
+      
+          <div class="card">
+            <img 
+            src="./assets/descarga.jpeg" 
+              alt="Imagen de un bus azul en una carretera" 
+              width="250" 
+              height="150"
+            />
+            <div class="card-content">
+              <h3>Ruta desde Buenos Aires</h3>
+              <p>
+                Lorem ipsum dolor sit amet.
+                <br/>Lorem ipsum dolor sit amet.
+              </p>
+              <a href="#" class="button">Saber más</a>
+            </div>
+          </div>
+        </div>
+    </div>-->
+
+
+    <section class="destination" id="destination">
+
+        <div class="heading">
+            <h1>Conoce nuestros destinos</h1>
+            <h3 style="color: rgb(90, 90, 92);">Viaja sin limites por toda la Argentina con nosotros</h3>
+        </div>
+
+        <div class="box-container">
+
+            <div class="box">
+                <div class="image">
+                    <img src="./assets/bus6.jpg" alt="">
+                </div>
+                <div class="content">
+                    <h3 style="color: rgb(42, 42, 175);">Buenos Aires</h3>
+                    <div class="boton-modal">
+                        <a href="./Vista Buenos Aires/index.html">
+                            <i class="fas fa-arrow-right">
+                                
+                            </i>
+                        </a>
+                        
+
+                    </div>
+                </div>
+            </div>
+
+            <div class="box">
+                <div class="image">
+                    <img src="assets/Córdoba.png" alt="">
+                </div>
+                <div class="content">
+                    <h3 style="color: rgb(42, 42, 175);">Córdoba</h3>
+                    <div class="boton-modal">
+                        <a href="./Vista Cordoba/index.html">
+                            <i class="fas fa-arrow-right">
+                                
+                            </i>
+
+
+                        </a>
+                        
+
+                    </div>
+                </div>
+            </div>
+            <div class="box">
+                <div class="image">
+                    <img src="./assets/barilo.png" alt="">
+                </div>
+                <div class="content">
+                    <h3 style="color: rgb(42, 42, 175);">Bariloche</h3>
+                    <div class="boton-modal">
+                        <a href="./Vista Bariloche/index.html">
+                            <i class="fas fa-arrow-right">
+                                
+                            </i>
+                        </a>
+                        
+
+                    </div>
+                </div>
+            </div>
+            <div class="box">
+                <div class="image">
+                    <img src="assets/patagonia.png" alt="">
+                </div>
+                <div class="content">
+                    <h3 style="color: rgb(42, 42, 175);">Patagonia</h3>
+                    <div class="boton-modal">
+                        <a href="./Vista Patagonia/index.html">
+                            <i class="fas fa-arrow-right">
+                                
+                            </i>
+                        </a>
+                        
+
+                    </div>
+                </div>
+            </div>
+            <div class="box">
+                <div class="image">
+                    <img src="assets/mendoza.png" alt="">
+                </div>
+                <div class="content">
+                    <h3 style="color: rgb(42, 42, 175);">Mendoza</h3>
+                    <div class="boton-modal">
+                        <a href="./Vista Mendoza/index.html">
+                            <i class="fas fa-arrow-right">
+
+                            </i>
+
+
+                        </a>
+                        
+
+                    </div>
+                </div>
+            </div>
+            <div class="box">
+                <div class="image">
+                    <img src="./assets/cataratas.png" alt="">
+                </div>
+                <div class="content">
+                    <h3 style="color: rgb(42, 42, 175);">Misiones</h3>
+                    <div class="boton-modal">
+                        <a href="./Vista cataratas/index.html">
+                            <i class="fas fa-arrow-right">
+
+                            </i>
+                        </a>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+        <input type="checkbox" id="btn-modal">
+        <div class="container-modal">
+            <div class="content-modal">
+                <h2>Itenerario</h2>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Alias voluptas esse sit, minima ratione voluptate dignissimos illum aperiam rerum vero, natus cum animi qui, iusto autem aliquam aut expedita cupiditate!
+                </p>
+                <div class="btn-cerrar">
+                    <label for="btn-modal">Cerrar</label>
+                </div>
+
+            </div>
+            <label for="btn-modal" class="cerrar-modal"></label>
+        </div>
+
+    </section>
+    <!--seccion del interior del chaco -->
+
+    <section class="turismo-seccion">
+        <div class="turismo-container">
+            <!-- Sección del anuncio -->
+            <div class="turismo-paquete">
+                <div class="turismo-anuncio">
+                    <img src="./assets/interior1.jpg" alt="Publicidad Andesmar">
+                    <a href="https://turismoandesmar.com"></a>
+                </div>
+            </div>
+
+            <!-- Tarjetas con imágenes -->
+            <div class="turismo-tarjetas">
+                <a href="https://enlace-buenos-aires.com" class="tarjeta-ciudad">
+                    <img src="./assets/interior2.jpg" alt="Buenos Aires">
+                </a>
+                <a href="https://enlace-cordoba.com" class="tarjeta-ciudad">
+                    <img src="./assets/interior3.jpg" alt="Córdoba">
+                </a>
+                <a href="https://enlace-mendoza.com" class="tarjeta-ciudad tarjeta-grande">
+                    <img src="./assets/interior4.jpg" alt="Mendoza">
+                </a>
+            </div>
+        </div>
+    </section>
+
+
+
+
+    <footer class="footer">
+        <div class="container2">
+            <div class="row">
+                <div class="footer-col">
+                    <h4>Empresa</h4>
+                    <ul>
+                        <li><a href="#">Sobre Nosotros</a></li>
+                        <li><a href="#">Nuestros servicios</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Ayuda</h4>
+                    <ul>
+                        <li><a href="#">Metodos de pago</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Nuestras Redes sociales</h4>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Start of HubSpot Embed Code -->
+    <script src="./js/app.js"></script>
+    <script type="text/javascript" id="hs-script-loader" async defer src="//js-na1.hs-scripts.com/47398269.js"></script>
+    <!-- End of HubSpot Embed Code -->
+
+</body>
+
+</html>
